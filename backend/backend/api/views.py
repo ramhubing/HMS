@@ -1,3 +1,4 @@
+import os
 from django.http import JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from pymongo import MongoClient
@@ -9,7 +10,8 @@ import json
 # MONGODB CONNECTION
 # =========================================================
 
-client = MongoClient("mongodb://localhost:27017/")
+MONGO_URI = os.getenv("MONGO_URI", "mongodb://localhost:27017/")
+client = MongoClient(MONGO_URI)
 
 db = client["HMS"]
 

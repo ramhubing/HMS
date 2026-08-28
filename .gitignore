@@ -1,0 +1,23 @@
+# React / Node
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Django
+db.sqlite3
+*.log
+
+# IDE
+.vscode/
+.idea/
